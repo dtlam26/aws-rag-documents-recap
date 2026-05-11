@@ -1,0 +1,313 @@
+timestamp,message
+1776761938091,"INIT_START Runtime Version: python:3.14.v39	Runtime Version ARN: arn:aws:lambda:eu-north-1::runtime:06dae9ab05ccfc05b6ef62a6c3f8c3976f2962ec872732763a914c0041151809
+"
+1776761938487,"[DEBUG]	2026-04-21T08:58:58.487Z		Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+"
+1776761938489,"[DEBUG]	2026-04-21T08:58:58.489Z		Changing event name from before-call.apigateway to before-call.api-gateway
+"
+1776761938490,"[DEBUG]	2026-04-21T08:58:58.490Z		Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+"
+1776761938491,"[DEBUG]	2026-04-21T08:58:58.491Z		Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+"
+1776761938491,"[DEBUG]	2026-04-21T08:58:58.491Z		Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+"
+1776761938491,"[DEBUG]	2026-04-21T08:58:58.491Z		Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+"
+1776761938492,"[DEBUG]	2026-04-21T08:58:58.492Z		Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+"
+1776761938494,"[DEBUG]	2026-04-21T08:58:58.494Z		Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+"
+1776761938494,"[DEBUG]	2026-04-21T08:58:58.494Z		Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+"
+1776761938494,"[DEBUG]	2026-04-21T08:58:58.494Z		Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+"
+1776761938494,"[DEBUG]	2026-04-21T08:58:58.494Z		Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+"
+1776761938499,"[DEBUG]	2026-04-21T08:58:58.499Z		IMDS ENDPOINT: http://169.254.169.254/
+"
+1776761938501,"[DEBUG]	2026-04-21T08:58:58.501Z		Looking for credentials via: env
+"
+1776761938501,"[INFO]	2026-04-21T08:58:58.501Z		Found credentials in environment variables.
+"
+1776761938508,"[DEBUG]	2026-04-21T08:58:58.508Z		Loading JSON file: /var/lang/lib/python3.14/site-packages/botocore/data/endpoints.json
+"
+1776761938533,"[DEBUG]	2026-04-21T08:58:58.533Z		Loading JSON file: /var/lang/lib/python3.14/site-packages/botocore/data/sdk-default-configuration.json
+"
+1776761938534,"[DEBUG]	2026-04-21T08:58:58.534Z		Event choose-service-name: calling handler <function handle_service_name_alias at 0x7f1bad5fbed0>
+"
+1776761938678,"[DEBUG]	2026-04-21T08:58:58.678Z		Loading JSON file: /var/lang/lib/python3.14/site-packages/botocore/data/s3/2006-03-01/service-2.json.gz
+"
+1776761938688,"[DEBUG]	2026-04-21T08:58:58.688Z		Loading JSON file: /var/lang/lib/python3.14/site-packages/botocore/data/s3/2006-03-01/service-2.sdk-extras.json
+"
+1776761938707,"[DEBUG]	2026-04-21T08:58:58.707Z		Loading JSON file: /var/lang/lib/python3.14/site-packages/botocore/data/s3/2006-03-01/endpoint-rule-set-1.json.gz
+"
+1776761938719,"[DEBUG]	2026-04-21T08:58:58.719Z		Loading JSON file: /var/lang/lib/python3.14/site-packages/botocore/data/partitions.json
+"
+1776761938721,"[DEBUG]	2026-04-21T08:58:58.721Z		Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x7f1bad72b3d0>
+"
+1776761938721,"[DEBUG]	2026-04-21T08:58:58.721Z		Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x7f1bae7e22a0>
+"
+1776761938745,"[DEBUG]	2026-04-21T08:58:58.745Z		Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x7f1bad72b110>
+"
+1776761938745,"[DEBUG]	2026-04-21T08:58:58.745Z		Looking for endpoint for s3 via: environment_service
+"
+1776761938745,"[DEBUG]	2026-04-21T08:58:58.745Z		Looking for endpoint for s3 via: environment_global
+"
+1776761938745,"[DEBUG]	2026-04-21T08:58:58.745Z		Looking for endpoint for s3 via: config_service
+"
+1776761938745,"[DEBUG]	2026-04-21T08:58:58.745Z		Looking for endpoint for s3 via: config_global
+"
+1776761938745,"[DEBUG]	2026-04-21T08:58:58.745Z		No configured endpoint found.
+"
+1776761938746,"[DEBUG]	2026-04-21T08:58:58.746Z		Setting s3 timeout as (60, 60)
+"
+1776761938749,"[DEBUG]	2026-04-21T08:58:58.749Z		Loading JSON file: /var/lang/lib/python3.14/site-packages/botocore/data/_retry.json
+"
+1776761938750,"[DEBUG]	2026-04-21T08:58:58.750Z		Registering retry handlers for service: s3
+"
+1776761938750,"[DEBUG]	2026-04-21T08:58:58.750Z		Registering S3 region redirector handler
+"
+1776761938751,"[DEBUG]	2026-04-21T08:58:58.751Z		Registering S3Express Identity Resolver
+"
+1776761938754,"START RequestId: 01332328-a938-473f-8e2a-00034b26fcf8 Version: $LATEST
+"
+1776761938754,"[DEBUG]	2026-04-21T08:58:58.754Z	01332328-a938-473f-8e2a-00034b26fcf8	Received event from Logger: 
+{
+    ""version"": ""1.0"",
+    ""knowledgeBaseId"": ""ORQI2U0EY6"",
+    ""bucketName"": ""aws-optimize-chunk-lam-bucket"",
+    ""dataSourceId"": ""E6BJKTVJFH"",
+    ""ingestionJobId"": ""JJVOY7DDKY"",
+    ""priorTask"": ""CHUNKING"",
+    ""inputFiles"": [
+        {
+            ""contentBatches"": [
+                {
+                    ""key"": ""aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON""
+                }
+            ],
+            ""originalFileLocation"": {
+                ""type"": ""S3"",
+                ""s3_location"": {
+                    ""uri"": ""s3://aws-lam-practice-docments/function_clean.txt""
+                }
+            }
+        }
+    ]
+}
+"
+1776761938754,"[DEBUG]	2026-04-21T08:58:58.754Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.GetObject: calling handler <function sse_md5 at 0x7f1bad615dd0>
+"
+1776761938754,"[DEBUG]	2026-04-21T08:58:58.754Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.GetObject: calling handler <function validate_bucket_name at 0x7f1bad615d20>
+"
+1776761938754,"[DEBUG]	2026-04-21T08:58:58.754Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.GetObject: calling handler <function remove_bucket_from_url_paths_from_model at 0x7f1bad6283b0>
+"
+1776761938755,"[DEBUG]	2026-04-21T08:58:58.754Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.GetObject: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x7f1bacc627b0>>
+"
+1776761938755,"[DEBUG]	2026-04-21T08:58:58.755Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.GetObject: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x7f1bad6cf380>>
+"
+1776761938755,"[DEBUG]	2026-04-21T08:58:58.755Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.GetObject: calling handler <function generate_idempotent_uuid at 0x7f1bad615b10>
+"
+1776761938755,"[DEBUG]	2026-04-21T08:58:58.755Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.GetObject: calling handler <function _handle_request_validation_mode_member at 0x7f1bad628b40>
+"
+1776761938755,"[DEBUG]	2026-04-21T08:58:58.755Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x7f1bad6285c0>
+"
+1776761938755,"[DEBUG]	2026-04-21T08:58:58.755Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x7f1bacc627b0>>
+"
+1776761938755,"[DEBUG]	2026-04-21T08:58:58.755Z	01332328-a938-473f-8e2a-00034b26fcf8	Calling endpoint provider with parameters: {'Bucket': 'aws-optimize-chunk-lam-bucket', 'Region': 'eu-north-1', 'UseFIPS': False, 'UseDualStack': False, 'ForcePathStyle': False, 'Accelerate': False, 'UseGlobalEndpoint': False, 'Key': 'aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True}
+"
+1776761938772,"[DEBUG]	2026-04-21T08:58:58.772Z	01332328-a938-473f-8e2a-00034b26fcf8	Endpoint provider result: https://aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com
+"
+1776761938772,"[DEBUG]	2026-04-21T08:58:58.772Z	01332328-a938-473f-8e2a-00034b26fcf8	Selecting from endpoint provider's list of auth schemes: ""sigv4"". User selected auth scheme is: ""None""
+"
+1776761938772,"[DEBUG]	2026-04-21T08:58:58.772Z	01332328-a938-473f-8e2a-00034b26fcf8	Selected auth type ""v4"" as ""v4"" with signing context params: {'region': 'eu-north-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+"
+1776761938773,"[DEBUG]	2026-04-21T08:58:58.773Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-call.s3.GetObject: calling handler <function add_expect_header at 0x7f1bad616140>
+"
+1776761938773,"[DEBUG]	2026-04-21T08:58:58.773Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-call.s3.GetObject: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x7f1bacc62900>>
+"
+1776761938773,"[DEBUG]	2026-04-21T08:58:58.773Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-call.s3.GetObject: calling handler <function add_recursion_detection_header at 0x7f1bad6140f0>
+"
+1776761938773,"[DEBUG]	2026-04-21T08:58:58.773Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-call.s3.GetObject: calling handler <function inject_api_version_header_if_needed at 0x7f1bad6178a0>
+"
+1776761938773,"[DEBUG]	2026-04-21T08:58:58.773Z	01332328-a938-473f-8e2a-00034b26fcf8	Making request for OperationModel(name=GetObject) with params: {'url_path': '/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON', 'query_string': {}, 'method': 'GET', 'headers': {'x-amz-checksum-mode': 'ENABLED', 'User-Agent': 'Boto3/1.40.4 md/Botocore#1.40.4 ua/2.1 os/linux#5.10.252-285.992.amzn2.x86_64 md/arch#x86_64 lang/python#3.14.3 md/pyimpl#CPython exec-env/AWS_Lambda_python3.14 m/b,Z,D cfg/retry-mode#legacy Botocore/1.40.4', 'X-Amzn-Trace-Id': 'Root=1-69e73c51-38a38d246e88afa21f3c3d65;Parent=6057140e133174de;Sampled=0;Lineage=1:16319366:0'}, 'body': b'', 'auth_path': '/aws-optimize-chunk-lam-bucket/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON', 'url': 'https://aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON', 'context': {'client_region': 'eu-north-1', 'client_config': <botocore.config.Config object at 0x7f1bacc60830>, 'has_streaming_input': False, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 's3_redirect': {'redirected': False, 'bucket': 'aws-optimize-chunk-lam-bucket', 'params': {'Bucket': 'aws-optimize-chunk-lam-bucket', 'Key': 'aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON', 'ChecksumMode': 'ENABLED'}}, 'input_params': {'Bucket': 'aws-optimize-chunk-lam-bucket', 'Key': 'aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON'}, 'signing': {'region': 'eu-north-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'eu-north-1'}]}, 'checksum': {'response_algorithms': ['crc32', 'sha1', 'sha256']}}}
+"
+1776761938774,"[DEBUG]	2026-04-21T08:58:58.774Z	01332328-a938-473f-8e2a-00034b26fcf8	Event request-created.s3.GetObject: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x7f1bad487e00>>
+"
+1776761938774,"[DEBUG]	2026-04-21T08:58:58.774Z	01332328-a938-473f-8e2a-00034b26fcf8	Event choose-signer.s3.GetObject: calling handler <function set_operation_specific_signer at 0x7f1bad615850>
+"
+1776761938774,"[DEBUG]	2026-04-21T08:58:58.774Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-sign.s3.GetObject: calling handler <function remove_arn_from_signing_path at 0x7f1bad628510>
+"
+1776761938774,"[DEBUG]	2026-04-21T08:58:58.774Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-sign.s3.GetObject: calling handler <function _set_extra_headers_for_unsigned_request at 0x7f1bad628bf0>
+"
+1776761938774,"[DEBUG]	2026-04-21T08:58:58.774Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-sign.s3.GetObject: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x7f1bacc62900>>
+"
+1776761938774,"[DEBUG]	2026-04-21T08:58:58.774Z	01332328-a938-473f-8e2a-00034b26fcf8	Calculating signature using v4 auth.
+"
+1776761938774,"[DEBUG]	2026-04-21T08:58:58.774Z	01332328-a938-473f-8e2a-00034b26fcf8	CanonicalRequest:
+GET
+/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON
+
+host:aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com
+x-amz-checksum-mode:ENABLED
+x-amz-content-sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+x-amz-date:20260421T085858Z
+x-amz-security-token:IQoJb3JpZ2luX2VjEGkaCmV1LW5vcnRoLTEiSDBGAiEAhivvQBv5YQ9dmclmFMLpk23w3sSW+4M7MxGFf6KkdSkCIQCv6snGWwGiB2M5kNOl3QKHQr9zIQlE3hPEmzYxAaTHviqqBAgyEAAaDDA1ODI2NDQwMzEwNiIMnirGZ4GNWSOFUro4KocEoPz8EnvIJw0SISEoxPRz2dTMFeCQnFssN5d3Foo6J/6KhvRctcOsQWgA8oqcMOB6cQY2cVRQHbUorV9+e2ZhyMVcOIERUdY1KXffDyU7rw2CF6aoeTpW3V7WQ2HdAgRLX1w14sKRyxUutLTlCckhqjueCEIJ1KiVaqVsMiAEkPwDz+cuXwAfZ3kL/pWWsvyhdvWPHS1xSj7aZAgzxSWmxwhHINDuTYSbPGKTOZdOvKjLMeL1LYkHJPIOlNky+xRZn8FNDiTX1vcxx/b6PaxeX+1tC0ovGzEtd+lNgzLnShRbktBt+E8Zn5Xeff0YD3oqnX2kCL9CBAac2t8v+j393v5AFQZzcDymLOptYro/TUjFxDMsA6YMq52DJ9UElpKQcuBLvfUWlwzJ8rLdRMXLUaKNTc3S3BcXW/fU25y2hIw9HJ1ajG/keMv4KtQ9gR+e/gUNZgJW783r5Uihd2dcK+QwpEOMkLpiO6lsM2VpsiN+TfinCzKzo26B6sRKa2kHAFMXmdwEPknrqrkvXbEeP+CJvW6FuTLrQVKv/9dvt32tlC+zMawGeYzpa1V2W7smsPTh+E1YZ/eGJGfu4YXbQIzjShiuQAtZwTEpA3zF92gHR6dcTyY2DbwSKjrkhsHOWNzWmqxqedVD+qfmhfPBZ1DKIJ1aa00umjKN+zMgIsB2kQfEGJ/uMNH4nM8GOqEBJg9/SdaThVmmKME81vgBOQJh2mZtIBihIo8MlEe4ADs8eQBDJaXtBS5GwYdbBs3n42GQiCeUJSBR0asrxkf2z8KHi+31Ch3s2J6zQbhLH5AF3xgBdM0Z71L8VXFRfoetsjFh87SsZaoH5ukdD893D0Evl8Zusuc2lTkSJ3YK1M1M+aWF6GlkDGSjYzRxJ02ncQo/72Dhb7t4XCYoPNdAVos=
+
+host;x-amz-checksum-mode;x-amz-content-sha256;x-amz-date;x-amz-security-token
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+"
+1776761938812,"[DEBUG]	2026-04-21T08:58:58.812Z	01332328-a938-473f-8e2a-00034b26fcf8	StringToSign:
+AWS4-HMAC-SHA256
+20260421T085858Z
+20260421/eu-north-1/s3/aws4_request
+5d366d3620d0864781050c4e893d6f0273098d5965586a6b44c8f5abc667b901
+"
+1776761938812,"[DEBUG]	2026-04-21T08:58:58.812Z	01332328-a938-473f-8e2a-00034b26fcf8	Signature:
+c7d55bdacf9b3ec5d4079f55a13d474ae0ac8bb0a58f0af1211803a9032c90ca
+"
+1776761938812,"[DEBUG]	2026-04-21T08:58:58.812Z	01332328-a938-473f-8e2a-00034b26fcf8	Event request-created.s3.GetObject: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x7f1bacbcf890>>
+"
+1776761938813,"[DEBUG]	2026-04-21T08:58:58.813Z	01332328-a938-473f-8e2a-00034b26fcf8	Event request-created.s3.GetObject: calling handler <function add_retry_headers at 0x7f1bad628300>
+"
+1776761938813,"[DEBUG]	2026-04-21T08:58:58.813Z	01332328-a938-473f-8e2a-00034b26fcf8	Sending http request: <AWSPreparedRequest stream_output=True, method=GET, url=https://aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON, headers={'x-amz-checksum-mode': b'ENABLED', 'User-Agent': b'Boto3/1.40.4 md/Botocore#1.40.4 ua/2.1 os/linux#5.10.252-285.992.amzn2.x86_64 md/arch#x86_64 lang/python#3.14.3 md/pyimpl#CPython exec-env/AWS_Lambda_python3.14 m/b,Z,D cfg/retry-mode#legacy Botocore/1.40.4', 'X-Amzn-Trace-Id': b'Root=1-69e73c51-38a38d246e88afa21f3c3d65;Parent=6057140e133174de;Sampled=0;Lineage=1:16319366:0', 'X-Amz-Date': b'20260421T085858Z', 'X-Amz-Security-Token': b'IQoJb3JpZ2luX2VjEGkaCmV1LW5vcnRoLTEiSDBGAiEAhivvQBv5YQ9dmclmFMLpk23w3sSW+4M7MxGFf6KkdSkCIQCv6snGWwGiB2M5kNOl3QKHQr9zIQlE3hPEmzYxAaTHviqqBAgyEAAaDDA1ODI2NDQwMzEwNiIMnirGZ4GNWSOFUro4KocEoPz8EnvIJw0SISEoxPRz2dTMFeCQnFssN5d3Foo6J/6KhvRctcOsQWgA8oqcMOB6cQY2cVRQHbUorV9+e2ZhyMVcOIERUdY1KXffDyU7rw2CF6aoeTpW3V7WQ2HdAgRLX1w14sKRyxUutLTlCckhqjueCEIJ1KiVaqVsMiAEkPwDz+cuXwAfZ3kL/pWWsvyhdvWPHS1xSj7aZAgzxSWmxwhHINDuTYSbPGKTOZdOvKjLMeL1LYkHJPIOlNky+xRZn8FNDiTX1vcxx/b6PaxeX+1tC0ovGzEtd+lNgzLnShRbktBt+E8Zn5Xeff0YD3oqnX2kCL9CBAac2t8v+j393v5AFQZzcDymLOptYro/TUjFxDMsA6YMq52DJ9UElpKQcuBLvfUWlwzJ8rLdRMXLUaKNTc3S3BcXW/fU25y2hIw9HJ1ajG/keMv4KtQ9gR+e/gUNZgJW783r5Uihd2dcK+QwpEOMkLpiO6lsM2VpsiN+TfinCzKzo26B6sRKa2kHAFMXmdwEPknrqrkvXbEeP+CJvW6FuTLrQVKv/9dvt32tlC+zMawGeYzpa1V2W7smsPTh+E1YZ/eGJGfu4YXbQIzjShiuQAtZwTEpA3zF92gHR6dcTyY2DbwSKjrkhsHOWNzWmqxqedVD+qfmhfPBZ1DKIJ1aa00umjKN+zMgIsB2kQfEGJ/uMNH4nM8GOqEBJg9/SdaThVmmKME81vgBOQJh2mZtIBihIo8MlEe4ADs8eQBDJaXtBS5GwYdbBs3n42GQiCeUJSBR0asrxkf2z8KHi+31Ch3s2J6zQbhLH5AF3xgBdM0Z71L8VXFRfoetsjFh87SsZaoH5ukdD893D0Evl8Zusuc2lTkSJ3YK1M1M+aWF6GlkDGSjYzRxJ02ncQo/72Dhb7t4XCYoPNdAVos=', 'X-Amz-Content-SHA256': b'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', 'Authorization': b'AWS4-HMAC-SHA256 Credential=ASIAQ3EGUHSRD62L37D5/20260421/eu-north-1/s3/aws4_request, SignedHeaders=host;x-amz-checksum-mode;x-amz-content-sha256;x-amz-date;x-amz-security-token, Signature=c7d55bdacf9b3ec5d4079f55a13d474ae0ac8bb0a58f0af1211803a9032c90ca', 'amz-sdk-invocation-id': b'37f6656f-5efc-4d62-a680-11f9d5366e54', 'amz-sdk-request': b'attempt=1'}>
+"
+1776761938813,"[DEBUG]	2026-04-21T08:58:58.813Z	01332328-a938-473f-8e2a-00034b26fcf8	Certificate path: /var/lang/lib/python3.14/site-packages/botocore/cacert.pem
+"
+1776761938814,"[DEBUG]	2026-04-21T08:58:58.814Z	01332328-a938-473f-8e2a-00034b26fcf8	Starting new HTTPS connection (1): aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com:443
+"
+1776761939077,"[DEBUG]	2026-04-21T08:58:59.076Z	01332328-a938-473f-8e2a-00034b26fcf8	https://aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com:443 ""GET /aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON HTTP/1.1"" 200 6311
+"
+1776761939077,"[DEBUG]	2026-04-21T08:58:59.077Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parse.s3.GetObject: calling handler <function _handle_200_error at 0x7f1bad628930>
+"
+1776761939077,"[DEBUG]	2026-04-21T08:58:59.077Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parse.s3.GetObject: calling handler <function handle_expires_header at 0x7f1bad628720>
+"
+1776761939077,"[DEBUG]	2026-04-21T08:58:59.077Z	01332328-a938-473f-8e2a-00034b26fcf8	Response headers: {'x-amz-id-2': 'CIZr/JDH6Usr00TEQ0d3NURb4+mBPKFJGetUL8g8oKyoG13xGVAlFhtO4bZn4nF2HOkIb6wJKcxyuUp/NiG8xkJDLz4i/uD7', 'x-amz-request-id': '4FP9MMPKG8K56CRZ', 'Date': 'Tue, 21 Apr 2026 08:59:00 GMT', 'Last-Modified': 'Tue, 21 Apr 2026 08:58:58 GMT', 'ETag': '""a3e5b63ef87cf12091ff67a1246eb3ee""', 'x-amz-checksum-crc32': 'kJuDrQ==', 'x-amz-checksum-type': 'FULL_OBJECT', 'x-amz-server-side-encryption': 'AES256', 'Accept-Ranges': 'bytes', 'Content-Type': 'text/plain; charset=UTF-8', 'Content-Length': '6311', 'Server': 'AmazonS3'}
+"
+1776761939077,"[DEBUG]	2026-04-21T08:58:59.077Z	01332328-a938-473f-8e2a-00034b26fcf8	Response body:
+<botocore.httpchecksum.StreamingChecksumBody object at 0x7f1bacc83220>
+"
+1776761939078,"[DEBUG]	2026-04-21T08:58:59.078Z	01332328-a938-473f-8e2a-00034b26fcf8	Event needs-retry.s3.GetObject: calling handler <function _update_status_code at 0x7f1bad628a90>
+"
+1776761939078,"[DEBUG]	2026-04-21T08:58:59.078Z	01332328-a938-473f-8e2a-00034b26fcf8	Event needs-retry.s3.GetObject: calling handler <botocore.retryhandler.RetryHandler object at 0x7f1bacc62660>
+"
+1776761939078,"[DEBUG]	2026-04-21T08:58:59.078Z	01332328-a938-473f-8e2a-00034b26fcf8	No retry needed.
+"
+1776761939078,"[DEBUG]	2026-04-21T08:58:59.078Z	01332328-a938-473f-8e2a-00034b26fcf8	Event needs-retry.s3.GetObject: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x7f1bacc627b0>>
+"
+1776761939079,"[INFO]	2026-04-21T08:58:59.079Z	01332328-a938-473f-8e2a-00034b26fcf8	[""#glClear:"", "" - type: OpenGL support"", "" - Clears the buffers to preset values. Commonly used to clear color, depth, and stencil buffers before rendering each frame. Accepts bitwise masks like GL_COLOR_BUFFER_BIT, GL_DEPTH_BUFFER_BIT, and GL_STENCIL_BUFFER_BIT."", "" "", "" #glDrawArrays:"", "" - type: OpenGL support"", "" - Renders primitives from array data. Takes parameters for the primitive type (GL_TRIANGLES, GL_LINES, etc.), the starting index, and the number of vertices to render. Essential for drawing geometry without indexed vertices."", "" "", "" #glDrawElements:"", "" - type: OpenGL support"", "" - Renders primitives using indexed data. More memory-efficient than glDrawArrays as it reuses vertices through an index buffer. Takes primitive type, index count, index type, and pointer to indices."", "" "", "" #glBindTexture:"", "" - type: OpenGL support"", "" - Binds a named texture to a texture target. Required before performing operations on a texture object. Takes parameters for the target (GL_TEXTURE_2D, GL_TEXTURE_CUBE_MAP, etc.) and the texture ID."", "" "", "" #glBufferData:"", "" - type: OpenGL support"", "" - Creates and initializes a buffer object's data store. Used to upload vertex data, index data, or uniform data to GPU memory. Takes target, size, data pointer, and usage hint (GL_STATIC_DRAW, GL_DYNAMIC_DRAW, etc.).#glBufferData:"", "" - type: OpenGL support"", "" - Creates and initializes a buffer object's data store. Used to upload vertex data, index data, or uniform data to GPU memory. Takes target, size, data pointer, and usage hint (GL_STATIC_DRAW, GL_DYNAMIC_DRAW, etc.)."", "" "", "" #clEnqueueNDRangeKernel:"", "" - type: OpenCL support"", "" - Enqueues a command to execute a kernel on a device. Defines the global and local work sizes for parallel execution. Essential for launching compute kernels with specified work-group dimensions."", "" "", "" #clCreateBuffer:"", "" - type: OpenCL support"", "" - Creates a buffer object in global memory. Used to allocate memory on the OpenCL device that can be read from or written to by kernels. Takes context, flags (CL_MEM_READ_WRITE, etc.), and size parameters."", "" "", "" #clSetKernelArg:"", "" - type: OpenCL support"", "" - Sets the argument value for a specific argument of a kernel. Must be called for each kernel argument before execution. Takes kernel, argument index, size, and pointer to the argument value."", "" "", "" #clEnqueueReadBuffer:"", "" - type: OpenCL support"", "" - Enqueues a command to read from a buffer object to host memory. Used to retrieve computation results from the device. Supports blocking and non-blocking read operations.#clEnqueueReadBuffer:"", "" - type: OpenCL support"", "" - Enqueues a command to read from a buffer object to host memory. Used to retrieve computation results from the device. Supports blocking and non-blocking read operations."", "" "", "" #clEnqueueWriteBuffer:"", "" - type: OpenCL support"", "" - Enqueues a command to write to a buffer object from host memory. Used to transfer input data to the device before kernel execution. Supports blocking and non-blocking write operations."", "" "", "" #glDrawArraysInstanced:"", "" - type: OpenGL support"", "" - Draws multiple instances of a range of elements. Useful for rendering many copies of the same geometry with slight variations (e.g., particle systems, foliage). Takes primitive type, start index, vertex count, and instance count."", "" "", "" #glDrawElementsInstanced:"", "" - type: OpenGL support"", "" - Draws multiple instances of indexed geometry. Combines the memory efficiency of indexed drawing with instancing capabilities. Ideal for rendering large numbers of similar objects efficiently."", "" "", "" #glDispatchCompute:"", "" - type: OpenGL support"", "" - Launches compute shader work groups. Part of OpenGL compute shaders, it specifies the number of work groups in each dimension (X, Y, Z). Used for general-purpose GPU computing within OpenGL."", "" "", "" #glMemoryBarrier:"", "" - type: OpenGL support"", "" - Defines a barrier ordering memory transactions.Part of OpenGL compute shaders, it specifies the number of work groups in each dimension (X, Y, Z). Used for general-purpose GPU computing within OpenGL."", "" "", "" #glMemoryBarrier:"", "" - type: OpenGL support"", "" - Defines a barrier ordering memory transactions. Essential for compute shaders to ensure writes are visible to subsequent operations. Takes bitwise mask specifying which memory operations to synchronize."", "" "", "" #glBindImageTexture:"", "" - type: OpenGL support"", "" - Binds a texture as an image texture for compute shaders. Enables read/write access to textures from compute shaders. Takes unit, texture ID, level, layered, layer, access mode, and format."", "" "", "" #clEnqueueTask:"", "" - type: OpenCL support"", "" - Enqueues a command to execute a single work-item kernel. Simpler alternative to clEnqueueNDRangeKernel for kernels that don't require parallel execution across multiple work-items."", "" "", "" #clEnqueueNativeKernel:"", "" - type: OpenCL support"", "" - Enqueues a native C/C++ function to execute on the device. Allows execution of host-compiled code on supported devices. Useful for integrating legacy code with OpenCL pipelines."", "" "", "" #clEnqueueFillBuffer:"", "" - type: OpenCL support"", "" - Enqueues a command to fill a buffer with a pattern. Efficiently initializes buffer memory with repeated values.Useful for integrating legacy code with OpenCL pipelines."", "" "", "" #clEnqueueFillBuffer:"", "" - type: OpenCL support"", "" - Enqueues a command to fill a buffer with a pattern. Efficiently initializes buffer memory with repeated values. Takes command queue, buffer, pattern pointer, pattern size, offset, and fill size."", "" "", "" #clEnqueueCopyBuffer:"", "" - type: OpenCL support"", "" - Enqueues a command to copy from one buffer to another. Performs device-to-device memory copy without host involvement. More efficient than reading to host and writing back to device."", "" "", "" #clEnqueueMapBuffer:"", "" - type: OpenCL support"", "" - Maps a region of a buffer into host memory. Provides direct access to device memory without explicit read/write commands. Returns a pointer that can be used to read/write the buffer contents directly.""]
+"
+1776761939079,"[DEBUG]	2026-04-21T08:58:59.079Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.PutObject: calling handler <function validate_ascii_metadata at 0x7f1bad616c40>
+"
+1776761939080,"[DEBUG]	2026-04-21T08:58:59.080Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.PutObject: calling handler <function sse_md5 at 0x7f1bad615dd0>
+"
+1776761939080,"[DEBUG]	2026-04-21T08:58:59.080Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.PutObject: calling handler <function convert_body_to_file_like_object at 0x7f1bad617740>
+"
+1776761939080,"[DEBUG]	2026-04-21T08:58:59.080Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.PutObject: calling handler <function validate_bucket_name at 0x7f1bad615d20>
+"
+1776761939080,"[DEBUG]	2026-04-21T08:58:59.080Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.PutObject: calling handler <function remove_bucket_from_url_paths_from_model at 0x7f1bad6283b0>
+"
+1776761939112,"[DEBUG]	2026-04-21T08:58:59.112Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x7f1bacc627b0>>
+"
+1776761939112,"[DEBUG]	2026-04-21T08:58:59.112Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.PutObject: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x7f1bad6cf380>>
+"
+1776761939112,"[DEBUG]	2026-04-21T08:58:59.112Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.PutObject: calling handler <function generate_idempotent_uuid at 0x7f1bad615b10>
+"
+1776761939112,"[DEBUG]	2026-04-21T08:58:59.112Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parameter-build.s3.PutObject: calling handler <function _handle_request_validation_mode_member at 0x7f1bad628b40>
+"
+1776761939112,"[DEBUG]	2026-04-21T08:58:59.112Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x7f1bad6285c0>
+"
+1776761939113,"[DEBUG]	2026-04-21T08:58:59.113Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x7f1bacc627b0>>
+"
+1776761939113,"[DEBUG]	2026-04-21T08:58:59.113Z	01332328-a938-473f-8e2a-00034b26fcf8	Calling endpoint provider with parameters: {'Bucket': 'aws-optimize-chunk-lam-bucket', 'Region': 'eu-north-1', 'UseFIPS': False, 'UseDualStack': False, 'ForcePathStyle': False, 'Accelerate': False, 'UseGlobalEndpoint': False, 'Key': 'Output/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True}
+"
+1776761939113,"[DEBUG]	2026-04-21T08:58:59.113Z	01332328-a938-473f-8e2a-00034b26fcf8	Endpoint provider result: https://aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com
+"
+1776761939113,"[DEBUG]	2026-04-21T08:58:59.113Z	01332328-a938-473f-8e2a-00034b26fcf8	Selecting from endpoint provider's list of auth schemes: ""sigv4"". User selected auth scheme is: ""None""
+"
+1776761939113,"[DEBUG]	2026-04-21T08:58:59.113Z	01332328-a938-473f-8e2a-00034b26fcf8	Selected auth type ""v4"" as ""v4"" with signing context params: {'region': 'eu-north-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+"
+1776761939114,"[DEBUG]	2026-04-21T08:58:59.114Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-call.s3.PutObject: calling handler <function add_expect_header at 0x7f1bad616140>
+"
+1776761939114,"[DEBUG]	2026-04-21T08:58:59.114Z	01332328-a938-473f-8e2a-00034b26fcf8	Adding expect 100 continue header to request.
+"
+1776761939114,"[DEBUG]	2026-04-21T08:58:59.114Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-call.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x7f1bacc62900>>
+"
+1776761939114,"[DEBUG]	2026-04-21T08:58:59.114Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-call.s3.PutObject: calling handler <function add_recursion_detection_header at 0x7f1bad6140f0>
+"
+1776761939114,"[DEBUG]	2026-04-21T08:58:59.114Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-call.s3.PutObject: calling handler <function inject_api_version_header_if_needed at 0x7f1bad6178a0>
+"
+1776761939114,"[DEBUG]	2026-04-21T08:58:59.114Z	01332328-a938-473f-8e2a-00034b26fcf8	Making request for OperationModel(name=PutObject) with params: {'url_path': '/Output/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON', 'query_string': {}, 'method': 'PUT', 'headers': {'User-Agent': 'Boto3/1.40.4 md/Botocore#1.40.4 ua/2.1 os/linux#5.10.252-285.992.amzn2.x86_64 md/arch#x86_64 lang/python#3.14.3 md/pyimpl#CPython exec-env/AWS_Lambda_python3.14 m/b,Z,D cfg/retry-mode#legacy Botocore/1.40.4', 'Expect': '100-continue', 'X-Amzn-Trace-Id': 'Root=1-69e73c51-38a38d246e88afa21f3c3d65;Parent=6057140e133174de;Sampled=0;Lineage=1:16319366:0', 'Transfer-Encoding': 'chunked', 'Content-Encoding': 'aws-chunked', 'X-Amz-Trailer': 'x-amz-checksum-crc32', 'X-Amz-Decoded-Content-Length': '7628', 'x-amz-sdk-checksum-algorithm': 'CRC32'}, 'body': <botocore.httpchecksum.AwsChunkedWrapper object at 0x7f1bacc63b60>, 'auth_path': '/aws-optimize-chunk-lam-bucket/Output/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON', 'url': 'https://aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com/Output/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON', 'context': {'client_region': 'eu-north-1', 'client_config': <botocore.config.Config object at 0x7f1bacc60830>, 'has_streaming_input': True, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 's3_redirect': {'redirected': False, 'bucket': 'aws-optimize-chunk-lam-bucket', 'params': {'Bucket': 'aws-optimize-chunk-lam-bucket', 'Key': 'Output/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON', 'Body': <_io.BytesIO object at 0x7f1bac99bb00>}}, 'input_params': {'Bucket': 'aws-optimize-chunk-lam-bucket', 'Key': 'Output/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON'}, 'signing': {'region': 'eu-north-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'eu-north-1'}]}, 'checksum': {'request_algorithm_header': {'name': 'x-amz-sdk-checksum-algorithm', 'value': 'CRC32'}, 'request_algorithm': {'algorithm': 'crc32', 'in': 'trailer', 'name': 'x-amz-checksum-crc32'}}}}
+"
+1776761939114,"[DEBUG]	2026-04-21T08:58:59.114Z	01332328-a938-473f-8e2a-00034b26fcf8	Event request-created.s3.PutObject: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x7f1bad487e00>>
+"
+1776761939115,"[DEBUG]	2026-04-21T08:58:59.115Z	01332328-a938-473f-8e2a-00034b26fcf8	Event choose-signer.s3.PutObject: calling handler <function set_operation_specific_signer at 0x7f1bad615850>
+"
+1776761939115,"[DEBUG]	2026-04-21T08:58:59.115Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-sign.s3.PutObject: calling handler <function remove_arn_from_signing_path at 0x7f1bad628510>
+"
+1776761939115,"[DEBUG]	2026-04-21T08:58:59.115Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-sign.s3.PutObject: calling handler <function _set_extra_headers_for_unsigned_request at 0x7f1bad628bf0>
+"
+1776761939115,"[DEBUG]	2026-04-21T08:58:59.115Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-sign.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x7f1bacc62900>>
+"
+1776761939115,"[DEBUG]	2026-04-21T08:58:59.115Z	01332328-a938-473f-8e2a-00034b26fcf8	Calculating signature using v4 auth.
+"
+1776761939115,"[DEBUG]	2026-04-21T08:58:59.115Z	01332328-a938-473f-8e2a-00034b26fcf8	CanonicalRequest:
+PUT
+/Output/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON
+
+content-encoding:aws-chunked
+host:aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com
+x-amz-content-sha256:STREAMING-UNSIGNED-PAYLOAD-TRAILER
+x-amz-date:20260421T085859Z
+x-amz-decoded-content-length:7628
+x-amz-sdk-checksum-algorithm:CRC32
+x-amz-security-token:IQoJb3JpZ2luX2VjEGkaCmV1LW5vcnRoLTEiSDBGAiEAhivvQBv5YQ9dmclmFMLpk23w3sSW+4M7MxGFf6KkdSkCIQCv6snGWwGiB2M5kNOl3QKHQr9zIQlE3hPEmzYxAaTHviqqBAgyEAAaDDA1ODI2NDQwMzEwNiIMnirGZ4GNWSOFUro4KocEoPz8EnvIJw0SISEoxPRz2dTMFeCQnFssN5d3Foo6J/6KhvRctcOsQWgA8oqcMOB6cQY2cVRQHbUorV9+e2ZhyMVcOIERUdY1KXffDyU7rw2CF6aoeTpW3V7WQ2HdAgRLX1w14sKRyxUutLTlCckhqjueCEIJ1KiVaqVsMiAEkPwDz+cuXwAfZ3kL/pWWsvyhdvWPHS1xSj7aZAgzxSWmxwhHINDuTYSbPGKTOZdOvKjLMeL1LYkHJPIOlNky+xRZn8FNDiTX1vcxx/b6PaxeX+1tC0ovGzEtd+lNgzLnShRbktBt+E8Zn5Xeff0YD3oqnX2kCL9CBAac2t8v+j393v5AFQZzcDymLOptYro/TUjFxDMsA6YMq52DJ9UElpKQcuBLvfUWlwzJ8rLdRMXLUaKNTc3S3BcXW/fU25y2hIw9HJ1ajG/keMv4KtQ9gR+e/gUNZgJW783r5Uihd2dcK+QwpEOMkLpiO6lsM2VpsiN+TfinCzKzo26B6sRKa2kHAFMXmdwEPknrqrkvXbEeP+CJvW6FuTLrQVKv/9dvt32tlC+zMawGeYzpa1V2W7smsPTh+E1YZ/eGJGfu4YXbQIzjShiuQAtZwTEpA3zF92gHR6dcTyY2DbwSKjrkhsHOWNzWmqxqedVD+qfmhfPBZ1DKIJ1aa00umjKN+zMgIsB2kQfEGJ/uMNH4nM8GOqEBJg9/SdaThVmmKME81vgBOQJh2mZtIBihIo8MlEe4ADs8eQBDJaXtBS5GwYdbBs3n42GQiCeUJSBR0asrxkf2z8KHi+31Ch3s2J6zQbhLH5AF3xgBdM0Z71L8VXFRfoetsjFh87SsZaoH5ukdD893D0Evl8Zusuc2lTkSJ3YK1M1M+aWF6GlkDGSjYzRxJ02ncQo/72Dhb7t4XCYoPNdAVos=
+x-amz-trailer:x-amz-checksum-crc32
+
+content-encoding;host;x-amz-content-sha256;x-amz-date;x-amz-decoded-content-length;x-amz-sdk-checksum-algorithm;x-amz-security-token;x-amz-trailer
+STREAMING-UNSIGNED-PAYLOAD-TRAILER
+"
+1776761939115,"[DEBUG]	2026-04-21T08:58:59.115Z	01332328-a938-473f-8e2a-00034b26fcf8	StringToSign:
+AWS4-HMAC-SHA256
+20260421T085859Z
+20260421/eu-north-1/s3/aws4_request
+8323bc95601f78b1803d6827386ca697c65c0d29b6cb966e62a315f6b0448bcd
+"
+1776761939115,"[DEBUG]	2026-04-21T08:58:59.115Z	01332328-a938-473f-8e2a-00034b26fcf8	Signature:
+aefdc761d5b14308cce6ae3b36b1217964dc4cb930e5416b120fdfcf24a47dea
+"
+1776761939115,"[DEBUG]	2026-04-21T08:58:59.115Z	01332328-a938-473f-8e2a-00034b26fcf8	Event request-created.s3.PutObject: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x7f1bacbcf890>>
+"
+1776761939116,"[DEBUG]	2026-04-21T08:58:59.116Z	01332328-a938-473f-8e2a-00034b26fcf8	Event request-created.s3.PutObject: calling handler <function add_retry_headers at 0x7f1bad628300>
+"
+1776761939172,"[DEBUG]	2026-04-21T08:58:59.116Z	01332328-a938-473f-8e2a-00034b26fcf8	Sending http request: <AWSPreparedRequest stream_output=False, method=PUT, url=https://aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com/Output/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON, headers={'User-Agent': b'Boto3/1.40.4 md/Botocore#1.40.4 ua/2.1 os/linux#5.10.252-285.992.amzn2.x86_64 md/arch#x86_64 lang/python#3.14.3 md/pyimpl#CPython exec-env/AWS_Lambda_python3.14 m/b,Z,U,D cfg/retry-mode#legacy Botocore/1.40.4', 'Expect': b'100-continue', 'X-Amzn-Trace-Id': b'Root=1-69e73c51-38a38d246e88afa21f3c3d65;Parent=6057140e133174de;Sampled=0;Lineage=1:16319366:0', 'Transfer-Encoding': b'chunked', 'Content-Encoding': b'aws-chunked', 'X-Amz-Trailer': b'x-amz-checksum-crc32', 'X-Amz-Decoded-Content-Length': b'7628', 'x-amz-sdk-checksum-algorithm': b'CRC32', 'X-Amz-Date': b'20260421T085859Z', 'X-Amz-Security-Token': b'IQoJb3JpZ2luX2VjEGkaCmV1LW5vcnRoLTEiSDBGAiEAhivvQBv5YQ9dmclmFMLpk23w3sSW+4M7MxGFf6KkdSkCIQCv6snGWwGiB2M5kNOl3QKHQr9zIQlE3hPEmzYxAaTHviqqBAgyEAAaDDA1ODI2NDQwMzEwNiIMnirGZ4GNWSOFUro4KocEoPz8EnvIJw0SISEoxPRz2dTMFeCQnFssN5d3Foo6J/6KhvRctcOsQWgA8oqcMOB6cQY2cVRQHbUorV9+e2ZhyMVcOIERUdY1KXffDyU7rw2CF6aoeTpW3V7WQ2HdAgRLX1w14sKRyxUutLTlCckhqjueCEIJ1KiVaqVsMiAEkPwDz+cuXwAfZ3kL/pWWsvyhdvWPHS1xSj7aZAgzxSWmxwhHINDuTYSbPGKTOZdOvKjLMeL1LYkHJPIOlNky+xRZn8FNDiTX1vcxx/b6PaxeX+1tC0ovGzEtd+lNgzLnShRbktBt+E8Zn5Xeff0YD3oqnX2kCL9CBAac2t8v+j393v5AFQZzcDymLOptYro/TUjFxDMsA6YMq52DJ9UElpKQcuBLvfUWlwzJ8rLdRMXLUaKNTc3S3BcXW/fU25y2hIw9HJ1ajG/keMv4KtQ9gR+e/gUNZgJW783r5Uihd2dcK+QwpEOMkLpiO6lsM2VpsiN+TfinCzKzo26B6sRKa2kHAFMXmdwEPknrqrkvXbEeP+CJvW6FuTLrQVKv/9dvt32tlC+zMawGeYzpa1V2W7smsPTh+E1YZ/eGJGfu4YXbQIzjShiuQAtZwTEpA3zF92gHR6dcTyY2DbwSKjrkhsHOWNzWmqxqedVD+qfmhfPBZ1DKIJ1aa00umjKN+zMgIsB2kQfEGJ/uMNH4nM8GOqEBJg9/SdaThVmmKME81vgBOQJh2mZtIBihIo8MlEe4ADs8eQBDJaXtBS5GwYdbBs3n42GQiCeUJSBR0asrxkf2z8KHi+31Ch3s2J6zQbhLH5AF3xgBdM0Z71L8VXFRfoetsjFh87SsZaoH5ukdD893D0Evl8Zusuc2lTkSJ3YK1M1M+aWF6GlkDGSjYzRxJ02ncQo/72Dhb7t4XCYoPNdAVos=', 'X-Amz-Content-SHA256': b'STREAMING-UNSIGNED-PAYLOAD-TRAILER', 'Authorization': b'AWS4-HMAC-SHA256 Credential=ASIAQ3EGUHSRD62L37D5/20260421/eu-north-1/s3/aws4_request, SignedHeaders=content-encoding;host;x-amz-content-sha256;x-amz-date;x-amz-decoded-content-length;x-amz-sdk-checksum-algorithm;x-amz-security-token;x-amz-trailer, Signature=aefdc761d5b14308cce6ae3b36b1217964dc4cb930e5416b120fdfcf24a47dea', 'amz-sdk-invocation-id': b'c60add59-0bec-4aa9-b70c-4a9e1d1fe3ba', 'amz-sdk-request': b'attempt=1'}>
+"
+1776761939172,"[DEBUG]	2026-04-21T08:58:59.172Z	01332328-a938-473f-8e2a-00034b26fcf8	Certificate path: /var/lang/lib/python3.14/site-packages/botocore/cacert.pem
+"
+1776761939173,"[DEBUG]	2026-04-21T08:58:59.173Z	01332328-a938-473f-8e2a-00034b26fcf8	Waiting for 100 Continue response.
+"
+1776761939192,"[DEBUG]	2026-04-21T08:58:59.192Z	01332328-a938-473f-8e2a-00034b26fcf8	100 Continue response seen, now sending request body.
+"
+1776761939217,"[DEBUG]	2026-04-21T08:58:59.217Z	01332328-a938-473f-8e2a-00034b26fcf8	https://aws-optimize-chunk-lam-bucket.s3.eu-north-1.amazonaws.com:443 ""PUT /Output/aws/bedrock/knowledge_bases/ORQI2U0EY6/E6BJKTVJFH/JJVOY7DDKY/function_clean_1.JSON HTTP/1.1"" 200 0
+"
+1776761939217,"[DEBUG]	2026-04-21T08:58:59.217Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parse.s3.PutObject: calling handler <function _handle_200_error at 0x7f1bad628930>
+"
+1776761939217,"[DEBUG]	2026-04-21T08:58:59.217Z	01332328-a938-473f-8e2a-00034b26fcf8	Event before-parse.s3.PutObject: calling handler <function handle_expires_header at 0x7f1bad628720>
+"
+1776761939217,"[DEBUG]	2026-04-21T08:58:59.217Z	01332328-a938-473f-8e2a-00034b26fcf8	Response headers: {'x-amz-id-2': 'x+NvTy92FXI6oXkMxfa2lCwbpxj0Cviah2PCP04EszEqdZmtPVtxZhmLkZGx+xufOqTmy8k3jrmUvon+VtGT5UyaCwV3tKug', 'x-amz-request-id': '4FPBZJH1AXADFJYF', 'Date': 'Tue, 21 Apr 2026 08:59:00 GMT', 'x-amz-server-side-encryption': 'AES256', 'ETag': '""b54807bf6c488ca35d443de10d07be86""', 'x-amz-checksum-crc32': 'UznoQA==', 'x-amz-checksum-type': 'FULL_OBJECT', 'Content-Length': '0', 'Server': 'AmazonS3'}
+"
+1776761939217,"[DEBUG]	2026-04-21T08:58:59.217Z	01332328-a938-473f-8e2a-00034b26fcf8	Response body:
+b''
+"
+1776761939218,"[DEBUG]	2026-04-21T08:58:59.217Z	01332328-a938-473f-8e2a-00034b26fcf8	Event needs-retry.s3.PutObject: calling handler <function _update_status_code at 0x7f1bad628a90>
+"
+1776761939218,"[DEBUG]	2026-04-21T08:58:59.218Z	01332328-a938-473f-8e2a-00034b26fcf8	Event needs-retry.s3.PutObject: calling handler <botocore.retryhandler.RetryHandler object at 0x7f1bacc62660>
+"
+1776761939218,"[DEBUG]	2026-04-21T08:58:59.218Z	01332328-a938-473f-8e2a-00034b26fcf8	No retry needed.
+"
+1776761939218,"[DEBUG]	2026-04-21T08:58:59.218Z	01332328-a938-473f-8e2a-00034b26fcf8	Event needs-retry.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x7f1bacc627b0>>
+"
+1776761939233,"END RequestId: 01332328-a938-473f-8e2a-00034b26fcf8
+"
+1776761939233,"REPORT RequestId: 01332328-a938-473f-8e2a-00034b26fcf8	Duration: 479.59 ms	Billed Duration: 1142 ms	Memory Size: 128 MB	Max Memory Used: 96 MB	Init Duration: 661.88 ms	
+"

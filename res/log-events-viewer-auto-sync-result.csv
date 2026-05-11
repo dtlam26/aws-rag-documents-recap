@@ -1,0 +1,89 @@
+timestamp,message
+1776429782058,"INIT_START Runtime Version: python:3.14.v38	Runtime Version ARN: arn:aws:lambda:eu-north-1::runtime:6198fb9c708e48010232459840699b2264ba8cc36621c703d5cd31b2245e02d1
+"
+1776429782529,"START RequestId: 872f3ed5-5351-47eb-81d6-a6aeb16713d4 Version: $LATEST
+"
+1776429782530,'"=== Lambda triggered at 2026-04-17T12:43:02.530484 ===
+"
+1776429782530,"Event: {
+"
+1776429782530,"""Records"": [
+"
+1776429782530,"{
+"
+1776429782530,"""eventVersion"": ""2.1"",
+"
+1776429782530,"""eventSource"": ""aws:s3"",
+"
+1776429782530,"""awsRegion"": ""eu-north-1"",
+"
+1776429782530,"""eventTime"": ""2026-04-17T12:43:00.876Z"",
+"
+1776429782530,"""eventName"": ""ObjectCreated:Put"",
+"
+1776429782530,"""userIdentity"": {
+"
+1776429782530,"""principalId"": ""AWS:AIDAQ3EGUHSRKWOKG2IOO""
+"
+1776429782530,"},
+"
+1776429782530,"""requestParameters"": {
+"
+1776429782530,"""sourceIPAddress"": ""203.126.64.69""
+"
+1776429782530,"},
+"
+1776429782530,"""responseElements"": {
+"
+1776429782530,"""x-amz-request-id"": ""5G5DWSCDJMG1Q193"",
+"
+1776429782530,"""x-amz-id-2"": ""9vUGEGBsngBvAtUcr9PfVBxdqV42dI6f4enQO1Snk4wt/O5PzuQAMjbEQ09YBlZpbItFuyKL773kJ4uvzvTiwA7SccC4CBCBjg06LCKTvNQ=""
+"
+1776429782530,"},
+"
+1776429782530,"""s3"": {
+"
+1776429782530,"""s3SchemaVersion"": ""1.0"",
+"
+1776429782530,"""configurationId"": ""d4a82ade-e012-4a1d-a3aa-75a0ea10205e"",
+"
+1776429782530,"""bucket"": {
+"
+1776429782530,"""name"": ""aws-lam-practice-docments"",
+"
+1776429782530,"""ownerIdentity"": {
+"
+1776429782530,"""principalId"": ""A3DA1NGLA5YMHG""
+"
+1776429782530,"},
+"
+1776429782530,"""arn"": ""arn:aws:s3:::aws-lam-practice-docments""
+"
+1776429782530,"},
+"
+1776429782530,"""object"": {
+"
+1776429782530,"""key"": ""c.txt"",
+"
+1776429782530,"""size"": 3250,
+"
+1776429782530,"""eTag"": ""bc2be260dd8628f7e6d6ce9a9fad3552"",
+"
+1776429782530,"""sequencer"": ""0069E22AD48C6609B7""
+"
+1776429782530,"}
+"
+1776429782530,"}
+"
+1776429782530,"}
+"
+1776429782530,"]
+"
+1776429782530,"}
+"
+1776429782530,"Bucket: aws-lam-practice-docments: file c.txt
+"
+1776429783745,"END RequestId: 872f3ed5-5351-47eb-81d6-a6aeb16713d4
+"
+1776429783746,"REPORT RequestId: 872f3ed5-5351-47eb-81d6-a6aeb16713d4	Duration: 1215.60 ms	Billed Duration: 1684 ms	Memory Size: 128 MB	Max Memory Used: 91 MB	Init Duration: 467.90 ms	
+"
